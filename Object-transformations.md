@@ -1,4 +1,4 @@
-# Pascalize (based on Inflecto gem, could be written from scratch)
+### Pascalize (based on Inflecto gem, could be written from scratch)
 
 ```ruby
   # Camelizes name of the given +object+ (acquired via .to_s) but with the first letter downcased.
